@@ -8,6 +8,8 @@ Move ICS signal protection (pull up and zener diode) near ICS connectors.
 
 Change SMD resistors and capacitors from 1206 size to 0805 size.
 
+Add pull-up on Pmod side signal.
+
 # which is better ideas?
 
 ## Half duplex or Full duplex
