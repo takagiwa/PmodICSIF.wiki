@@ -1,5 +1,9 @@
 Welcome to the PmodICSIF wiki!
 
+# Next update
+
+Change voltage converter to SN74LVC1T45(DRLR|DBVR|DCKR) to be simple circuit. It also changing duplex to half (on Pmod connector).
+
 # which is better ideas?
 
 ## Half duplex or Full duplex
