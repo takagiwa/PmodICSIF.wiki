@@ -7,6 +7,7 @@ Welcome to the PmodICSIF wiki!
 * Change SMD resistors and capacitors from 1206 size to 0805 size.
 * Add pull-up on Pmod side signal.
 * Add mount holes
+* Change foot print of C3, D4 and D5.
 
 # which is better ideas?
 
