@@ -6,6 +6,7 @@ Welcome to the PmodICSIF wiki!
 * Move ICS signal protection (pull up and zener diode) near ICS connectors.
 * Change SMD resistors and capacitors from 1206 size to 0805 size.
 * Add pull-up on Pmod side signal.
+* Add mount holes
 
 # which is better ideas?
 
