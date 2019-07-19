@@ -4,7 +4,7 @@ Welcome to the PmodICSIF wiki!
 
 Change voltage converter to SN74LVC1T45(DRLR|DBVR|DCKR) to be simple circuit. It also changing duplex to half (on Pmod connector).
 
-Mode ICS signal protection (pull up and zener diode) near ICS connectors.
+Move ICS signal protection (pull up and zener diode) near ICS connectors.
 
 
 # which is better ideas?
