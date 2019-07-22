@@ -3,6 +3,7 @@ Welcome to the PmodICSIF wiki!
 # Next update
 
 * Change signal level converter to SN74LVC1T45DBVR to be more simple circuit. It also changing duplex to half (on Pmod connector).
+* Increase number of channels from two to four.
 * Move ICS signal protection (pull up and zener diode) near ICS connectors.
 * Change SMD resistors and capacitors from 1206 size to 0805 size.
 * Add pull-up on Pmod side signal.
