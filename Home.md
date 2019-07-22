@@ -13,18 +13,6 @@ Welcome to the PmodICSIF wiki!
 * Change foot print of C3, D4 and D5.
 * Change servo motor connector from pin header to ZH type.
 
-# which is better ideas?
-
-## Half duplex or Full duplex
-
-Change to half duplex on Pmod connector and make four independent ICS ports or keep full duplex (easy for FPGA side) and two independent ICS ports.
-
-I think four ICS ports makes long board. It is weak mechanically.
-
-## Where 7805 put on
-
-Move 7805 to another board and distribute multiple ICS interface board. In other words, remove 7805 and add +5V (ICS signal power source) connector. Or keep 7805.
-
 # Reference
 
 RCB-4HV なんかは1コネクタあたりサーボは4個までを想定している模様。
