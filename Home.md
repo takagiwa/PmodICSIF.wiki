@@ -39,4 +39,5 @@ RCB-4HV なんかは1コネクタあたりサーボは4個までを想定して�
 TPS565201 は一応、7V 5A 出力が可能な FFT 内蔵 DC-DC コンバータ。モーターに使ってもいいのかはわからない。
 
 プリメイドAI には ALPHA & OMEGA SEMICONDUCTOR 社の AOZ1094AI が実装されていて、5A 出力 Simple Buck Regulator とされてたけど、製造終了で代替品無し。
+https://twitter.com/beam8000/status/1148928695542804480
 これであれば、TI の石でもまあ悪くはなさそう。
