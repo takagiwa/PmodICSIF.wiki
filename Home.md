@@ -8,6 +8,7 @@ Welcome to the PmodICSIF wiki!
 * Add pull-up on Pmod side signal.
 * Add mount holes
 * Change foot print of C3, D4 and D5.
+* Change servo motor connector to ZH type.
 
 # which is better ideas?
 
@@ -20,3 +21,12 @@ I think four ICS ports makes long board. It is weak mechanically.
 ## Where 7805 put on
 
 Move 7805 to another board and distribute multiple ICS interface board. In other words, remove 7805 and add +5V (ICS signal power source) connector. Or keep 7805.
+
+# Reference
+
+RCB-4HV なんかは1コネクタあたりサーボは4個までを想定している模様。
+
+想定サーボは KRS-2552RHV ICS と KRS-3204 ICS 。
+
+消費電力は最大 1.3A と 2.2A。パターン設計でおおざっぱに 1A = 1mm らしいので、4個ずつを想定するならワースト 8.8mm を想定しないといけない。でも ZH コネクタはピン間 1.5mm 。
+プリメイド AI の場合はほとんどその 1.5mm 幅一杯で配線しているから、それを信じて同じように配線するしかない。
