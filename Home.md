@@ -10,7 +10,7 @@ Welcome to the PmodICSIF wiki!
 * Add pull-up on Pmod side signal.
 * Add mount holes
 * Change foot print of C3, D4 and D5.
-* Change servo motor connector to ZH type.
+* Change servo motor connector from pin header to ZH type.
 
 # which is better ideas?
 
