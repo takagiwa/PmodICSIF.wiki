@@ -22,7 +22,7 @@ other reference : http://aitech.ac.jp/~furuhasi/robo/technical/motor/serial.html
 
 # Single ended and half duplex
 
-can use this pmod.
+Maybe we can use this pmod.
 
 # Single ended and full duplex
 
