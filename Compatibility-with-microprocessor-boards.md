@@ -1,4 +1,4 @@
-無理。
+UART モードでチャンネル数を絞れば可能。
 
 https://store.digilentinc.com/pmod-hat-adapter-pmod-expansion-for-raspberry-pi/
 
