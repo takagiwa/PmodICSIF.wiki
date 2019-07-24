@@ -1,6 +1,8 @@
-UART モードで 1ch であれば可能。
+There are only one channel of UART defined on Pmod standard.
 
-電源側のレギュレータはそもそも入力側がサーボに合わせていれてくれればいいので、信号用の 5V レギュレータが動作するレベル以上を入れてもらえばよい。
+Need power supply for servo motor. Put 5V regulator for signal transceiver.
+
+# Examples of microprocessor boards and adapter boards
 
 https://reference.digilentinc.com/reference/add-ons/pmod-hat/reference-manual
 
