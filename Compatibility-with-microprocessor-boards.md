@@ -1,6 +1,6 @@
 UART モードで 1ch であれば可能。
 
-https://store.digilentinc.com/pmod-hat-adapter-pmod-expansion-for-raspberry-pi/
+電源側のレギュレータはそもそも入力側がサーボに合わせていれてくれればいいので、信号用の 5V レギュレータが動作するレベル以上を入れてもらえばよい。
 
 https://reference.digilentinc.com/reference/add-ons/pmod-hat/reference-manual
 
