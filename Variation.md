@@ -1,19 +1,39 @@
-# Single ended & half duplex (ICS, G15 Cube Servo)
+# Single ended & half duplex
 
-## Maximum channels : HV 2ch and MV 2ch
+Target: ICS, G15 Cube Servo
 
-## Easy to interface to microprocessor boards : 1ch
+## Maximum channels
 
-## Limited to Premaid Ai (reset) : 2 wires(without power supply) x 2ch .
+HV 2ch and MV 2ch
 
-# Single ended & full duplex (V-SERVO)
+## Easy to interface to microprocessor boards
 
-## Maximum channels : 4ch
+1ch
 
-## Easy to interface to microprocessor boards : 1ch
+## Limited to Premaid Ai (reset)
 
-# Differential and half duplex (Command Type Servo, Smart Actuator Module)
+2 wires(without power supply) x 2ch
 
-## Maximum channels : 4ch
+# Single ended & full duplex
 
-## Easy to interface to microprocessor boards : 1ch
+Target: V-SERVO
+
+## Maximum channels
+
+4ch
+
+## Easy to interface to microprocessor boards
+
+1ch
+
+# Differential and half duplex
+
+Target: Command Type Servo, Smart Actuator Module
+
+## Maximum channels
+
+4ch
+
+## Easy to interface to microprocessor boards
+
+1ch
