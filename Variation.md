@@ -1,3 +1,5 @@
+**Try to make compatible PCB in three signal type. Assign single channel first.**
+
 # Single ended & half duplex
 
 Target: ICS, G15 Cube Servo
