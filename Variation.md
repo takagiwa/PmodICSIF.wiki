@@ -26,7 +26,7 @@ Target: ICS, G15 Cube Servo
 
 2 wires(without power supply) x 2ch
 
-* External power input
+* External power input (do not supply power to servo connectors)
 * DC-DC converter for level converter
 
 ## Maximum channels to Premaid Ai (without CPU board)
