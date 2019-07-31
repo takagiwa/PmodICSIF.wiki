@@ -6,12 +6,11 @@ Target: ICS, G15 Cube Servo
 
 ## Maximum channels
 
-HV 2ch and MV 2ch
+4ch
 
 ### Power lines
 
 * External power input
-* DC-DC converter for MV line
 * DC-DC converter for level converter
 
 ## Easy to interface to microprocessor boards
@@ -28,6 +27,16 @@ HV 2ch and MV 2ch
 2 wires(without power supply) x 2ch
 
 * External power input
+* DC-DC converter for level converter
+
+## Maximum channels to Premaid Ai (without CPU board)
+
+HV 2ch and MV 2ch
+
+### Power lines
+
+* External power input
+* DC-DC converter for MV line
 * DC-DC converter for level converter
 
 # Single ended & full duplex
