@@ -8,6 +8,8 @@ Xilinx の 16550 UART コアも、何故かボーレート設定が働かなか�
 
 ----
 
+https://kondo-robot.com/w/wp-content/uploads/ICS3.5_3.6_SoftwareManual_2_3.pdf
+
 とりあえず EPROM 関係を除けば送信データが3バイト、読み出しデータが4バイトに収まるようなので、32bit で一気に読み書きするのがいいか。
 
 ポジションは書き込み3バイト、読み出し3バイト
