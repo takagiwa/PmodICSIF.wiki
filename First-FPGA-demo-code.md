@@ -21,3 +21,5 @@ https://kondo-robot.com/w/wp-content/uploads/ICS3.5_3.6_SoftwareManual_2_3.pdf
 コマンドを解釈して、データサイズを決定したり弾いたりする。
 
 32bit 中のバイトの配置はお好みに合わせて。
+
+とりあえず AXI-Lite で、クロックは 100MHz で、1.25Gbps 固定で。
