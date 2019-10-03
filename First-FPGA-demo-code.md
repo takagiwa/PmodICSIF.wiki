@@ -28,6 +28,12 @@ https://kondo-robot.com/w/wp-content/uploads/ICS3.5_3.6_SoftwareManual_2_3.pdf
 
 FIFO は推論した RAM を DualPort にして作りたい。16550 は 16 バイトの FIFO だったらしい。そのくらい用意すればいいか。
 
+http://zakii.la.coocan.jp/hdl/44_ram_rtl.htm
+
+http://marsee101.blog.fc2.com/blog-entry-1325.html
+
+推論はこのあたりを参考に。
+
 UART の送信プリミティブは AXI の 16550 と同じ計算でボーレート設定できるようにしよう（元クロック÷（16×値））。
 スタートビット長、データ長、ストップビット長、パリティ有りで even な所は固定でもいいか。パリティはちゃんと自分で作ろう。
 
@@ -44,3 +50,4 @@ UART の受信プリミティブは、同じ計算でボーレート設定しよ
 ステータスは両 FIFO の full と empty 、受信パリティエラー（ライトクリアは必要か）くらいか。
 
 送信イネーブルや受信イネーブルは要らないだろう。制御はあとは割り込みイネーブルくらいか。
+
