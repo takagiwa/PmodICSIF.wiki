@@ -36,6 +36,8 @@ https://twitter.com/beam8000/status/1148928695542804480
 
 sniffer にするときや外から制御だけするときのために、サーボ側の出力はデフォルトで off にしておき、Pmod 側から on/off 、ただし外から入ってきてたら off のまま、のような制御が必要。
 
+MOS-FET でスイッチすればいい話だけれど、せっかくなので BTS50060-1TEA あたりでスイッチするといいかもしれない。
+
 ## Power supply for 5V signal
 
 サーボ側の情報が無い。
