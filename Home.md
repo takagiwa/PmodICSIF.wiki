@@ -34,6 +34,8 @@ http://www.tij.co.jp/product/jp/TPS565201
 https://twitter.com/beam8000/status/1148928695542804480
 これであれば、TI の石でもまあ悪くはなさそう。
 
+sniffer にするときや外から制御だけするときのために、サーボ側の出力はデフォルトで off にしておき、Pmod 側から on/off 、ただし外から入ってきてたら off のまま、のような制御が必要。
+
 ## Power supply for 5V signal
 
 サーボ側の情報が無い。
